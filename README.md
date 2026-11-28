@@ -2,7 +2,7 @@
 
 ## Student Details
 
-- Name: Ganesh Karthikeya
+- Name: Sistla Ganesh Karthikeya 
 - Section: 4
 - NIAT ID: N26V01A0308
 - NRI Roll Number: 26000744
@@ -30,7 +30,7 @@ This repository contains my Python Activity-Based Learning projects, consisting 
 
 ## Submitted By
 
-**Ganesh Karthikeya**  
+** Sistla Ganesh Karthikeya**  
 Section 4  
 NIAT ID: N26V01A0308  
 NRI Roll Number: 26000744
